@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PeopleList</string>
+    <string name="add_person">Добавить человека</string>
+
+    <string-array name="first_names">
+        <item>Александр</item>
+        <item>Дмитрий</item>
+        <item>Максим</item>
+        <item>Иван</item>
+        <item>Елена</item>
+        <item>Анна</item>
+        <item>Мария</item>
+        <item>Ольга</item>
+    </string-array>
+
+    <string-array name="last_names">
+        <item>Иванов</item>
+        <item>Петров</item>
+        <item>Сидоров</item>
+        <item>Смирнов</item>
+        <item>Кузнецова</item>
+        <item>Попова</item>
+        <item>Соколова</item>
+        <item>Морозова</item>
+    </string-array>
+</resources>
